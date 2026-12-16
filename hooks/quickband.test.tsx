@@ -3209,6 +3209,8 @@ test('privacy: the chat list and title requests use only the selected profile', 
   const profile = '/Users/u/work profile'
   spy.env = { CLAUDE_CONFIG_DIR: profile }
   chats(on, [], [[S1, CARRIED]])
+  // The fake filesystem assumes paths outside the default profile exist unless listed here.
+  spy.gone = [`${profile}/jobs`, `${profile}/sessions`]
   const path = `${profile}/projects/-Users-u-proj/${S2}.jsonl`
   put(path, jsonl(asked('work question'), answered, { type: 'ai-title', aiTitle: 'Work chat' }), NOW)
   const panel = await open($)
