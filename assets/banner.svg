@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" role="img" aria-labelledby="t d">
+  <title id="t">quickband</title>
+  <desc id="d">A side panel for Claude Code in the terminal, on macOS.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f1f1e"/>
+      <stop offset="1" stop-color="#2b2b29"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="260" rx="20" fill="url(#bg)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="72" y="128" font-size="76" font-weight="700" fill="#ece9e2">quick<tspan fill="#e08562">band</tspan></text>
+    <text x="74" y="184" font-size="27" fill="#a9a69d">a side panel for Claude Code in the terminal</text>
+  </g>
+  <!-- a conversation at the left, the panel at the right -->
+  <g transform="translate(900 42)" fill="none" stroke-linecap="round" stroke-width="6">
+    <rect width="308" height="176" rx="14" stroke="#57554e" stroke-width="4"/>
+    <line x1="186" y1="2" x2="186" y2="174" stroke="#57554e" stroke-width="4"/>
+    <rect x="20" y="24" width="146" height="26" rx="7" fill="#3a3a37" stroke="none"/>
+    <g stroke="#a9a69d">
+      <line x1="44" y1="74" x2="146" y2="74"/>
+      <line x1="44" y1="100" x2="120" y2="100"/>
+      <line x1="44" y1="126" x2="152" y2="126"/>
+      <line x1="44" y1="152" x2="100" y2="152"/>
+    </g>
+    <g stroke="none">
+      <circle cx="26" cy="74" r="5" fill="#74c78c"/><circle cx="26" cy="100" r="5" fill="#74c78c"/>
+      <circle cx="26" cy="126" r="5" fill="#e08562"/><circle cx="26" cy="152" r="5" fill="#a9a69d"/>
+      <rect x="204" y="24" width="40" height="18" rx="5" fill="#e08562"/>
+      <rect x="250" y="24" width="18" height="18" rx="5" fill="#e2b96f"/><rect x="274" y="24" width="18" height="18" rx="5" fill="#8caaf2"/>
+      <rect x="206" y="84" width="14" height="24" fill="#8caaf2"/><rect x="226" y="72" width="14" height="36" fill="#8caaf2"/>
+      <rect x="246" y="60" width="14" height="48" fill="#8caaf2"/><rect x="266" y="78" width="14" height="30" fill="#e08562"/>
+    </g>
+    <line x1="206" y1="132" x2="288" y2="132" stroke="#57554e"/><line x1="206" y1="132" x2="238" y2="132" stroke="#8caaf2"/>
+    <line x1="206" y1="152" x2="288" y2="152" stroke="#57554e"/><line x1="206" y1="152" x2="256" y2="152" stroke="#74c78c"/>
+  </g>
+</svg>

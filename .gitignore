@@ -1,0 +1,32 @@
+# Your real settings live in ~/.claude/, never in this repo
+quickband.json
+my-band.json
+
+# Notes of the maintainer
+progress.md
+
+# Written by Claude Code for the editor
+.claude-plugin/types/
+
+# OS / editor / logs
+.DS_Store
+*~
+*.swp
+*.log
+
+# Git worktrees
+.worktrees/
+
+# Local profiles, transcripts and credentials
+.claude/
+.env
+.env.*
+!.env.example
+*.jsonl
+*.jsonl.record
+*.pem
+*.key
+*.bundle
+/extras/
+/backups/
+/Quickband-Denetim-*/

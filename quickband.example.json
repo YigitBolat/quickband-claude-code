@@ -1,0 +1,32 @@
+{
+  "sites": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai"
+    },
+    {
+      "name": "Claude Docs",
+      "url": "https://code.claude.com/docs"
+    }
+  ],
+  "folders": [],
+  "animation": true,
+  "prompts": [
+    {
+      "name": "Run the tests",
+      "text": "Run the tests and summarise the result briefly."
+    },
+    {
+      "name": "Summarise the changes",
+      "text": "Summarise my latest changes briefly."
+    },
+    {
+      "name": "Review the code",
+      "text": "Review the latest changes in this folder for bugs and gaps."
+    }
+  ]
+}

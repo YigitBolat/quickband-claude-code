@@ -1,0 +1,335 @@
+{
+  "name": "quickband",
+  "version": "1.0.1",
+  "description": "A side panel for Claude Code in the terminal, on macOS: your project, the files Claude wrote, all your chats, usage, saved prompts and folders, with messages and tool calls in the look of the desktop app.",
+  "author": {
+    "name": "YigitBolat",
+    "url": "https://github.com/YigitBolat"
+  },
+  "homepage": "https://github.com/YigitBolat/quickband-claude-code",
+  "repository": "https://github.com/YigitBolat/quickband-claude-code",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "mod",
+    "terminal",
+    "macos",
+    "side-panel",
+    "chats",
+    "theme",
+    "productivity"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the panel: auto (Turkish on a Turkish system, English on any other), en (English) or tr (Türkçe)",
+      "options": [
+        "auto",
+        "en",
+        "tr"
+      ],
+      "default": "auto"
+    },
+    "startTab": {
+      "type": "string",
+      "title": "Start tab",
+      "description": "Tab shown when a session starts",
+      "options": [
+        "project",
+        "outputs",
+        "sites",
+        "folders",
+        "usage",
+        "prompts"
+      ],
+      "default": "project"
+    },
+    "tabKeys": {
+      "type": "string",
+      "title": "Tab keys",
+      "description": "Keys that switch tabs while the band has focus: arrows (left/right), hl (h/l), both, or off",
+      "options": [
+        "arrows",
+        "hl",
+        "both",
+        "off"
+      ],
+      "default": "arrows"
+    },
+    "dayKeys": {
+      "type": "string",
+      "title": "Day keys",
+      "description": "Keys that step through days on the outputs tab: brackets ([ and ]), shift-arrows (shift+left/right), both, or off",
+      "options": [
+        "brackets",
+        "shift-arrows",
+        "both",
+        "off"
+      ],
+      "default": "both"
+    },
+    "revealKey": {
+      "type": "string",
+      "title": "Reveal key",
+      "description": "Key that shows the focused output file in Finder (outputs tab), or off",
+      "options": [
+        "f",
+        "r",
+        "off"
+      ],
+      "default": "f"
+    },
+    "showOutputs": {
+      "type": "boolean",
+      "title": "Show outputs tab",
+      "description": "Show the outputs tab",
+      "default": true
+    },
+    "showSites": {
+      "type": "boolean",
+      "title": "Show sites tab",
+      "description": "Show the sites tab",
+      "default": true
+    },
+    "showFolders": {
+      "type": "boolean",
+      "title": "Show folders tab",
+      "description": "Show the folders tab (working-folder restriction)",
+      "default": true
+    },
+    "showUsage": {
+      "type": "boolean",
+      "title": "Show usage tab",
+      "description": "Show the usage tab (model, context, limits, agents)",
+      "default": true
+    },
+    "showPrompts": {
+      "type": "boolean",
+      "title": "Show prompts tab",
+      "description": "Show the prompts tab (saved prompts that fill the input box)",
+      "default": true
+    },
+    "palette": {
+      "type": "string",
+      "title": "Palette",
+      "description": "Colours of everything the mod draws: auto (desktop, or paper where the terminal says it has a light background), desktop (quiet grey and coral), night, forest, cave, sunset, paper (for a light background) or claude-code (the colours of your Claude Code theme)",
+      "options": [
+        "auto",
+        "desktop",
+        "night",
+        "forest",
+        "cave",
+        "sunset",
+        "paper",
+        "claude-code"
+      ],
+      "default": "auto"
+    },
+    "panelFill": {
+      "type": "boolean",
+      "title": "Panel background",
+      "description": "Give the side panel a background of its own in the palette's colour; off leaves the terminal's",
+      "default": true
+    },
+    "backdrop": {
+      "type": "string",
+      "title": "Backdrop",
+      "description": "Faint marks behind the conversation: auto (what goes with the palette), none, stars, fireflies, snow, crystals or dots. Fullscreen layout only; it stands still when quickband.json has \"animation\": false, and is not drawn while Claude Code reduces motion",
+      "options": [
+        "auto",
+        "none",
+        "stars",
+        "fireflies",
+        "snow",
+        "crystals",
+        "dots"
+      ],
+      "default": "auto"
+    },
+    "backdropDensity": {
+      "type": "string",
+      "title": "Backdrop density",
+      "description": "How many marks the backdrop has: low or medium",
+      "options": [
+        "low",
+        "medium"
+      ],
+      "default": "low"
+    },
+    "accent": {
+      "type": "string",
+      "title": "Accent colour",
+      "description": "Colour of what is chosen: palette (the palette's own) or one of your Claude Code theme's: claude, suggestion or success",
+      "options": [
+        "palette",
+        "claude",
+        "suggestion",
+        "success"
+      ],
+      "default": "palette"
+    },
+    "notify": {
+      "type": "string",
+      "title": "Notifications",
+      "description": "macOS notification: off, done (a job of 30 seconds or more ended) or all (also when Claude waits for you)",
+      "options": [
+        "off",
+        "done",
+        "all"
+      ],
+      "default": "off"
+    },
+    "voiceKey": {
+      "type": "string",
+      "title": "Dictation shortcut",
+      "description": "Keyboard shortcut for dictation: off, ctrl+q or meta+v. The microphone button is shown whenever one of these is bound to voice:pushToTalk in ~/.claude/keybindings.json, also when this is off; off only stops the typed shortcut.",
+      "options": [
+        "off",
+        "ctrl+q",
+        "meta+v"
+      ],
+      "default": "off"
+    },
+    "usageBar": {
+      "type": "boolean",
+      "title": "Usage bar",
+      "description": "Show context and limits at the foot of the panel",
+      "default": true
+    },
+    "welcome": {
+      "type": "string",
+      "title": "Header",
+      "description": "What the header shows: mascot (the mod's cat), own (the \"logo\" lines of ~/.claude/quickband.json) or claude (Claude Code's own)",
+      "options": [
+        "mascot",
+        "own",
+        "claude"
+      ],
+      "default": "mascot"
+    },
+    "miner": {
+      "type": "string",
+      "title": "Mining animation",
+      "description": "Who mines at the foot of the panel: cat, crab (the mod's own) or off",
+      "options": [
+        "cat",
+        "crab",
+        "off"
+      ],
+      "default": "cat"
+    },
+    "animation": {
+      "type": "string",
+      "title": "Motion",
+      "description": "How often what moves is drawn: calm (three times a second, half the work) or smooth (six times)",
+      "options": [
+        "calm",
+        "smooth"
+      ],
+      "default": "calm"
+    },
+    "messageBar": {
+      "type": "boolean",
+      "title": "Message card",
+      "description": "Put your own messages on a plate with rounded corners; a long one is folded to three rows",
+      "default": true
+    },
+    "replyMark": {
+      "type": "boolean",
+      "title": "Reply mark",
+      "description": "Put a dot before each of Claude's replies, and the line that joins its steps",
+      "default": true
+    },
+    "codeFrames": {
+      "type": "boolean",
+      "title": "Code frames",
+      "description": "Frame code blocks with the language, a copy button and folding for long ones",
+      "default": true
+    },
+    "toolLook": {
+      "type": "string",
+      "title": "Tool calls",
+      "description": "card: the command and the two ends of its output on a card; line: one line each, a click unfolds it; claude: as Claude Code draws them",
+      "default": "card",
+      "options": [
+        "card",
+        "line",
+        "claude"
+      ]
+    },
+    "toolLines": {
+      "type": "boolean",
+      "title": "Draw tool calls",
+      "description": "Off: tool calls stay as Claude Code draws them, whatever \"Tool calls\" says",
+      "default": true
+    },
+    "spinnerWords": {
+      "type": "boolean",
+      "title": "Own words while working",
+      "description": "Say on the line that turns while Claude works what is being done; your \"workingLines\" stand where nothing exact can be said",
+      "default": true
+    },
+    "liveCard": {
+      "type": "boolean",
+      "title": "Live card",
+      "description": "A card at the top of the side panel: what Claude is doing, how long, and its task list",
+      "default": true
+    },
+    "activityChart": {
+      "type": "boolean",
+      "title": "Week chart",
+      "description": "A chart of the last 7 days of tool calls on the project tab",
+      "default": true
+    },
+    "promptChips": {
+      "type": "boolean",
+      "title": "Prompt chips",
+      "description": "Saved prompts as buttons above an empty input box; a click fills the box, nothing is sent",
+      "default": true
+    },
+    "promptShortcut": {
+      "type": "boolean",
+      "title": "; shortcut",
+      "description": "Type ; and a saved prompt is suggested",
+      "default": true
+    },
+    "liveStrip": {
+      "type": "boolean",
+      "title": "Live strip",
+      "description": "One line above the box saying what Claude is doing, while the side panel is closed",
+      "default": true
+    },
+    "miniBuddy": {
+      "type": "boolean",
+      "title": "Mini miner",
+      "description": "A small cat or crab beside the input box while the side panel is closed",
+      "default": true
+    },
+    "statusInfo": {
+      "type": "boolean",
+      "title": "Status line",
+      "description": "Git branch, context and limit in the status line while the side panel is closed",
+      "default": true
+    },
+    "ownPlaceholder": {
+      "type": "boolean",
+      "title": "Example line",
+      "description": "Own example lines in an empty input box",
+      "default": true
+    },
+    "autoChatTitles": {
+      "type": "boolean",
+      "title": "Send excerpts to Haiku for chat titles",
+      "description": "Off by default. For chats with inherited titles in this project, send excerpts from up to three of your messages to Haiku through Claude Code, including on startup. Uses your quota.",
+      "default": false
+    },
+    "miniChat": {
+      "type": "boolean",
+      "title": "Mini Claude",
+      "description": "A small chat in the side panel; it uses your quota",
+      "default": true
+    }
+  }
+}

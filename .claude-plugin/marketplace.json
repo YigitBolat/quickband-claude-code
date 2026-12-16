@@ -1,0 +1,24 @@
+{
+  "name": "quickband",
+  "owner": {
+    "name": "YigitBolat",
+    "url": "https://github.com/YigitBolat"
+  },
+  "description": "quickband: a side panel for Claude Code in the terminal (macOS).",
+  "plugins": [
+    {
+      "name": "quickband",
+      "source": "./",
+      "description": "A side panel for Claude Code in the terminal, on macOS: your project, the files Claude wrote, all your chats, usage, saved prompts and folders, with messages and tool calls in the look of the desktop app.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "tags": [
+        "claude-code",
+        "mod",
+        "terminal",
+        "macos",
+        "productivity"
+      ]
+    }
+  ]
+}
