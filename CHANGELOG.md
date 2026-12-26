@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — 2026-12-27
+
+- Documentation only: a short animated tour, badges and a clearer first page in both READMEs. The mod itself is unchanged from 1.0.1.
+
 ## 1.0.1 — 2026-12-16
 
 - Quickband now asks Haiku for chat titles only if you enable it in Settings → Box. Existing saved titles stay available.

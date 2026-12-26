@@ -2,7 +2,9 @@
   <img src="assets/banner.svg" alt="quickband: Claude Code için yan panel" width="100%">
 </p>
 
-# quickband
+# quickband: Claude Code için yan panel
+
+[![Release](https://img.shields.io/github/v/release/YigitBolat/quickband-claude-code)](https://github.com/YigitBolat/quickband-claude-code/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![macOS](https://img.shields.io/badge/platform-macOS-lightgrey)
 
 **Terminaldeki Claude Code için bir yan panel (macOS).** Projeniz, Claude'un yazdığı dosyalar, bütün sohbetleriniz, kullanımınız ve kayıtlı istemleriniz sohbetin yanında, bir tık uzakta durur. Mesajlar ve araç çağrıları da Claude masaüstü uygulamasındaki gibi daha sakin görünür.
 
@@ -11,7 +13,7 @@
 *[English](README.md) · Resmî değildir: bir topluluk projesidir, Anthropic tarafından yapılmadı ve desteklenmiyor.*
 
 <p align="center">
-  <img src="assets/preview-tr.png" alt="quickband ile Claude Code: solda sohbet, sağda proje, sohbetler ve kullanım (örnek veriler)" width="100%">
+  <img src="assets/demo.gif" alt="quickband kısa tur: yan panel, sohbet listesi, kullanım limitleri, proje sekmesi, katlanan çıktı ve paletler (İngilizce arayüz, örnek veriler)" width="100%">
 </p>
 
 ## Kurulum
@@ -43,6 +45,10 @@ Kabuktan: `claude plugin marketplace add YigitBolat/quickband-claude-code`, ard�
 ## Kısa bir tur
 
 Karşınıza çıktığı sırayla. Resimlerdeki bütün veriler uydurmadır.
+
+<p align="center">
+  <img src="assets/preview-tr.png" alt="quickband ile Claude Code: solda sohbet, sağda proje, sohbetler ve kullanım (örnek veriler)" width="100%">
+</p>
 
 ### İlk açılış
 

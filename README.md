@@ -2,7 +2,9 @@
   <img src="assets/banner.svg" alt="quickband: a side panel for Claude Code" width="100%">
 </p>
 
-# quickband
+# quickband: a side panel for Claude Code
+
+[![Release](https://img.shields.io/github/v/release/YigitBolat/quickband-claude-code)](https://github.com/YigitBolat/quickband-claude-code/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![macOS](https://img.shields.io/badge/platform-macOS-lightgrey)
 
 **A side panel for Claude Code in the terminal, on macOS.** Your project, the files Claude wrote, all your chats, your usage and your saved prompts stand beside the conversation, one click away. Messages and tool calls get a calmer look, like in the Claude desktop app.
 
@@ -11,7 +13,7 @@
 *[Türkçe](README.tr.md) · Unofficial: a community project, not made or supported by Anthropic.*
 
 <p align="center">
-  <img src="assets/preview.png" alt="Claude Code with quickband: the conversation at the left, the panel with project, chats and usage at the right (example data)" width="100%">
+  <img src="assets/demo.gif" alt="A short tour of quickband: the side panel, the chat list, usage limits, the project tab, folded output and palettes (example data)" width="100%">
 </p>
 
 ## Install
@@ -43,6 +45,12 @@ From a shell it is `claude plugin marketplace add YigitBolat/quickband-claude-co
 ## A short tour
 
 In the order you meet it. All pictures show invented example data.
+
+<p align="center">
+  <img src="assets/preview.png" alt="Claude Code with quickband: the conversation at the left, the panel with project, chats and usage at the right" width="100%">
+</p>
+
+**In short, this Claude Code mod is** a chat and session browser for every folder, a usage and limits view (context, 5-hour, weekly), a project and git view, a prompt library and a set of themes, in one panel.
 
 ### The first start
 

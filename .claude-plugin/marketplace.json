@@ -10,7 +10,7 @@
       "name": "quickband",
       "source": "./",
       "description": "A side panel for Claude Code in the terminal, on macOS: your project, the files Claude wrote, all your chats, usage, saved prompts and folders, with messages and tool calls in the look of the desktop app.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "productivity",
       "tags": [
         "claude-code",
