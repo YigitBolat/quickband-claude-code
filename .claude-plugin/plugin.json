@@ -1,6 +1,6 @@
 {
   "name": "quickband",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "A side panel for Claude Code in the terminal, on macOS: your project, the files Claude wrote, all your chats, usage, saved prompts and folders, with messages and tool calls in the look of the desktop app.",
   "author": {
     "name": "YigitBolat",
