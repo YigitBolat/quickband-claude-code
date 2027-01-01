@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 2027-01-01
+
+- The mod itself is unchanged from 1.0.2. It is now developed in this repository, in the open.
+- Version numbers say how finished an update is from now on: the first number is a full release, the second a tested update, the third a small one that is not fully tested yet.
+
 ## 1.0.2 — 2026-12-27
 
 - Documentation only: a short animated tour, badges and a clearer first page in both READMEs. The mod itself is unchanged from 1.0.1.

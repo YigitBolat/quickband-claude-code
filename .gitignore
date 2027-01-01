@@ -2,7 +2,7 @@
 quickband.json
 my-band.json
 
-# Notes of the maintainer
+# Working notes of the maintainer: on the Mac only, this repository is public
 progress.md
 
 # Written by Claude Code for the editor
@@ -26,7 +26,20 @@ progress.md
 *.jsonl.record
 *.pem
 *.key
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+
+# Dependencies, build output, caches
+node_modules/
+dist/
+build/
+.cache/
+*.tsbuildinfo
+__pycache__/
+
+# Belongs beside the repository, never in it
 *.bundle
 /extras/
 /backups/
-/Quickband-Denetim-*/
